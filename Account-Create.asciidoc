@@ -1,0 +1,54 @@
+It should be easy to create an account for you. If you can solve the puzzle.
+I'm going to explain the logic of the puzzle here.
+
+you are able to register if the puzzle is successful.
+
+Register POST
+
+	https://verification-va.byteoversea.com/get?aid=1233&lang=tr&app_name=musical_ly&iid=3904258184056177263&vc=2018111625&did=5391282960746437180&ch=googleplay&os=0&challenge_code=1105
+	
+
+### important places
+	iid = 3904258184056177263
+	did = 5391282960746437180
+	vc   = 2018111625 (DATE)
+	
+these should match the information you would make with your registration.
+
+### Verifiy POST Example
+
+	Request URL: https://verification-va.byteoversea.com/verify?aid=1233&lang=tr&app_name=musical_ly&iid=3904258184056177263&vc=2018111625&did=5391282960746437180&ch=googleplay&os=0&challenge_code=1105
+	Request Method: POST
+	Status Code: 200 OK
+	Remote Address: 47.252.51.171:443
+	Referrer Policy: no-referrer-when-downgrade
+	Access-Control-Allow-Origin: *
+	Connection: keep-alive
+	Content-Encoding: gzip
+	Content-Type: application/json; charset=utf-8
+	Date: Thu, 20 Dec 2018 17:06:45 GMT
+	Server: nginx
+	Transfer-Encoding: chunked
+	Vary: Accept-Encoding, Accept-Encoding, Accept-Encoding
+	X-Tt-Logid: 2018122017064501011022624517037
+	Provisional headers are shown
+	Accept: */*
+	Content-Type: application/x-www-form-urlencoded; charset=UTF-8
+	Origin: https://verification-va.byteoversea.com
+	Referer: https://verification-va.byteoversea.com
+	User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 11_0 like Mac OS X) AppleWebKit/604.1.38 (KHTML, like Gecko) Version/11.0 Mobile/15A372 Safari/604.1
+	aid: 1233
+	lang: tr
+	app_name: musical_ly
+	iid: 3904258184056177263
+	vc: 2018111625
+	did: 5391282960746437180
+	ch: googleplay
+	os: 0
+	challenge_code: 1105
+	{"modified_img_width":335,"id":"02e4359e912e4de8d53c7005fc4c2c8eb2b6df8b","mode":"slide","reply":[{"relative_time":56,"x":2,"y":54},{"relative_time":66,"x":6,"y":54},{"relative_time":83,"x":14,"y":54},{"relative_time":109,"x":27,"y":54},{"relative_time":115,"x":34,"y":54},{"relative_time":148,"x":65,"y":54},{"relative_time":164,"x":80,"y":54},{"relative_time":181,"x":94,"y":54},{"relative_time":197,"x":109,"y":54},{"relative_time":215,"x":119,"y":54},{"relative_time":231,"x":131,"y":54},{"relative_time":247,"x":142,"y":54},{"relative_time":264,"x":159,"y":54},{"relative_time":281,"x":168,"y":54},{"relative_time":297,"x":173,"y":54},{"relative_time":315,"x":178,"y":54},{"relative_time":331,"x":182,"y":54},{"relative_time":349,"x":187,"y":54},{"relative_time":364,"x":189,"y":54},{"relative_time":414,"x":191,"y":54},{"relative_time":431,"x":192,"y":54},{"relative_time":448,"x":194,"y":54},{"relative_time":464,"x":195,"y":54},{"relative_time":481,"x":197,"y":54},{"relative_time":499,"x":201,"y":54},{"relative_time":514,"x":203,"y":54},{"relative_time":547,"x":211,"y":54},{"relative_time":563,"x":216,"y":54},{"relative_time":582,"x":219,"y":54},{"relative_time":598,"x":221,"y":54},{"relative_time":614,"x":222,"y":54},{"relative_time":631,"x":223,"y":54},{"relative_time":648,"x":226,"y":54},{"relative_time":664,"x":228,"y":54},{"relative_time":682,"x":229,"y":54},{"relative_time":697,"x":230,"y":54},{"relative_time":713,"x":231,"y":54},{"relative_time":732,"x":232,"y":54},{"relative_time":747,"x":237,"y":54},{"relative_time":768,"x":238,"y":54},{"relative_time":781,"x":239,"y":54},{"relative_time":798,"x":240,"y":54},{"relative_time":814,"x":242,"y":54},{"relative_time":830,"x":244,"y":54},{"relative_time":847,"x":246,"y":54},{"relative_time":872,"x":247,"y":54},{"relative_time":931,"x":248,"y":54},{"relative_time":948,"x":249,"y":54},{"relative_time":964,"x":250,"y":54},{"relative_time":1127,"x":252,"y":54},{"relative_time":1147,"x":253,"y":54},{"relative_time":1164,"x":254,"y":54},{"relative_time":1216,"x":255,"y":54},{"relative_time":1263,"x":257,"y":54},{"relative_time":1280,"x":258,"y":54},{"relative_time":1296,"x":260,"y":54},{"relative_time":1347,"x":261,"y":54}]}: 
+	
+https://api2.musical.ly/passport/email/register/v2/?aid=1233&lang=tr&app_name=musical_ly&iid=3904258184056177263&vc=2018111625&did=5391282960746437180&ch=googleplay&os=0&challenge_code=1105
+Post Fields
+
+          mix_mode=1&email=xor_string($username)&password=xor_string($password)&code=&recaptcha_token=
