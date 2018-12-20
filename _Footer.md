@@ -1,1 +1,2 @@
 * [Device Info Change](https://github.com/tolgatasci/musically-tiktok-api-python/wiki/Device-%C4%B0nfo-Change)
+* [Account Create](https://github.com/tolgatasci/musically-tiktok-api-python/wiki/Account-Create)
