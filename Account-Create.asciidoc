@@ -54,5 +54,8 @@ Post Fields
           mix_mode=1&email=xor_string($username)&password=xor_string($password)&code=&recaptcha_token=
 
 I didn't do it automatically. But I can create membership. With Manual Verification.
+
 image::https://github.com/tolgatasci/musically-tiktok-api-python/raw/master/tiktok.png[manuel bypass]
+
+
 image::https://github.com/tolgatasci/musically-tiktok-api-python/raw/master/puzzle-bypass.png[auto bypass]
